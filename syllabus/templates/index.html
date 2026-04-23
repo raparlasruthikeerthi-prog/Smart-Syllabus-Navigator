@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Study Planner</title>
+
+    <!-- Correct way for Flask -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <h1>📚 Study Planner</h1>
+
+    <!-- Text Input -->
+    <textarea id="textInput" placeholder="Enter topics separated by commas"></textarea>
+
+    <!-- Days Input -->
+    <input type="number" id="daysInput" placeholder="Enter number of days">
+
+    <!-- Generate Button -->
+    <button onclick="generatePlan()">Generate</button>
+
+    <!-- Results -->
+    <div id="results">
+        <h2>Topics</h2>
+        <ul id="topics"></ul>
+
+        <h2>YouTube Links</h2>
+        <ul id="videos"></ul>
+
+        <h2>Study Plan</h2>
+        <div id="plan"></div>
+    </div>
+
+    <!-- Correct way for Flask -->
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
